@@ -17,13 +17,13 @@ sudo mkdir ligolo
 cd ligolo
 sudo mkdir windows
 cd windows
-sudo wget https://github.com/nicocha30/ligolo-ng/releases/download/v0.8.3/ligolo-ng_agent_0.9.2_windows_amd64.zip
-sudo wget https://github.com/nicocha30/ligolo-ng/releases/download/v0.8.3/ligolo-ng_proxy_0.9.2_windows_amd64.zip
+sudo wget https://github.com/nicocha30/ligolo-ng/releases/download/v0.9.2/ligolo-ng_agent_0.9.2_windows_amd64.zip
+sudo wget https://github.com/nicocha30/ligolo-ng/releases/download/v0.9.2/ligolo-ng_proxy_0.9.2_windows_amd64.zip
 cd ..
 sudo mkdir linux
 cd linux
-sudo wget https://github.com/nicocha30/ligolo-ng/releases/download/v0.8.3/ligolo-ng_proxy_0.9.2_linux_amd64.tar.gz
-sudo wget https://github.com/nicocha30/ligolo-ng/releases/download/v0.8.3/ligolo-ng_agent_0.9.2_linux_amd64.tar.gz
+sudo wget https://github.com/nicocha30/ligolo-ng/releases/download/v0.9.2/ligolo-ng_proxy_0.9.2_linux_amd64.tar.gz
+sudo wget https://github.com/nicocha30/ligolo-ng/releases/download/v0.9.2/ligolo-ng_agent_0.9.2_linux_amd64.tar.gz
 cd /opt
 sudo mkdir peass
 cd peass
@@ -58,14 +58,14 @@ cd /opt
 sudo git clone https://github.com/urbanadventurer/username-anarchy.git
 sudo git clone https://github.com/kmahyyg/mremoteng-decrypt.git
 sudo git clone https://github.com/S3cur3Th1sSh1t/PowerSharpPack.git
-sudo git clone https://github.com/ly4k/PwnKit
+sudo git clone https://github.com/ly4k/PwnKit.git
 sudo mv PowerSharpPack powersharppack
-sudo git clone https://github.com/dirkjanm/PKINITtools
+sudo git clone https://github.com/dirkjanm/PKINITtools.git
 sudo mv PKINITtools pkinittools
 # cd pkinittools
 # pip install impacket minikerberos
 cd /opt
-sudo git clone https://github.com/Bashfuscator/Bashfuscator
+sudo git clone https://github.com/Bashfuscator/Bashfuscator.git
 sudo mv Bashfuscator bashfuscator
 # cd bashfuscator
 # pip install setuptools==65
