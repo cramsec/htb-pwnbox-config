@@ -77,7 +77,7 @@ cd /opt
 
 
 cd 
-sudo apt install eyewitness ca-certificates rsyslog exiftool ntpsec-ntpdate locate tree gpp-decrypt pdfid wmi-client build-essential pkg-config libkrb5-dev libclang-dev libevtx-utils chainsaw bloodhound -y
+sudo apt install mingw-w64 eyewitness ca-certificates rsyslog exiftool ntpsec-ntpdate locate tree gpp-decrypt pdfid wmi-client build-essential pkg-config libkrb5-dev libclang-dev libevtx-utils chainsaw bloodhound -y
 pipx install bloodyad pywhisker updog
 pipx ensurepath
 
